@@ -13,7 +13,7 @@ require (
 	github.com/livekit/protocol v1.52.1
 	github.com/twitchtv/twirp v8.1.3+incompatible
 	google.golang.org/api v0.311.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
 
